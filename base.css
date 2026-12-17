@@ -224,3 +224,10 @@ figure{margin:0}
 /* ---------- empty state ---------- */
 .empty{display:none;padding:36px 0;text-align:center;color:var(--muted);font-size:13.5px}
 .empty.on{display:block}
+
+/* ---------- utility strip: keep it on one clean line at phone width ---------- */
+@media (max-width:560px){
+  .util .wrap{justify-content:center;min-height:32px;font-size:11px;gap:8px;flex-wrap:nowrap}
+  .util .grp:last-child{display:none}
+  .util .grp{justify-content:center}
+}
