@@ -33,7 +33,7 @@ body{background-image:radial-gradient(720px 480px at 96% -6%,rgba(15,92,83,.06),
 .hero-art{border:0;border-radius:0;overflow:visible;position:relative}
 .hero-art .frame{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--mint);box-shadow:0 34px 60px -44px rgba(21,36,32,.6)}
 .hero-art .frame img{aspect-ratio:4/3;width:100%;object-fit:cover}
-.hero-art .chip{position:absolute;bottom:12px;inset-inline-end:12px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:12px;padding:9px 12px;display:flex;align-items:center;gap:9px;box-shadow:0 12px 24px -18px rgba(21,36,32,.6)}
+.hero-art .chip{position:absolute;top:12px;inset-inline-end:12px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:12px;padding:9px 12px;display:flex;align-items:center;gap:9px;box-shadow:0 12px 24px -18px rgba(21,36,32,.6)}
 .hero-art .chip b{font-family:var(--font-display);font-size:13px;display:block;font-weight:600}
 .hero-art .chip span{font-size:10.5px;color:var(--muted)}
 .hero-art .chip .ic{width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
