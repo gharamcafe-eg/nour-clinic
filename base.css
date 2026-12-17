@@ -176,7 +176,8 @@ figure{margin:0}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 
 /* ---------- floating CTA ---------- */
-.float-cta{position:fixed;inset-inline-start:16px;bottom:16px;z-index:70;display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 18px;border-radius:100px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:12.5px;box-shadow:0 16px 34px -14px rgba(0,0,0,.55);transition:transform .3s var(--ease),box-shadow .3s}
+.float-cta{position:fixed;inset-inline-start:16px;bottom:16px;z-index:70;display:inline-flex;opacity:0;pointer-events:none;transform:translateY(14px);align-items:center;gap:9px;height:48px;padding:0 18px;border-radius:100px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:12.5px;box-shadow:0 16px 34px -14px rgba(0,0,0,.55);transition:transform .3s var(--ease),box-shadow .3s}
+.float-cta.show{opacity:1;pointer-events:auto;transform:none}
 .float-cta:hover{transform:translateY(-2px)}
 .float-cta svg{width:16px;height:16px}
 @media(min-width:920px){.float-cta{inset-inline-start:24px;bottom:24px;height:52px;font-size:13px}}
