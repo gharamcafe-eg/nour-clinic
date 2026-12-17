@@ -17,8 +17,11 @@
   window.AR = ar;
 
   /* ---------- header ---------- */
-  var head = $("#head");
-  function onScroll() { if (head) head.classList.toggle("solid", window.scrollY > 8); }
+  var head = $("#head"), floatCta = document.querySelector(".float-cta");
+  function onScroll() {
+    if (head) head.classList.toggle("solid", window.scrollY > 8);
+    if (floatCta) floatCta.classList.toggle("show", window.scrollY > 420);
+  }
   onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
 
   /* ---------- mobile nav ---------- */
